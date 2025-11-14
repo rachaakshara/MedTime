@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #eaf3fa;
+    text-align: center;
+}
+
+.title {
+    margin-top: 40px;
+    font-size: 36px;
+    color: #236298;
+    font-weight: 700;
+}
+
+.subtitle {
+    color: #5a7a99;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    width: 360px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+}
+
+.input {
+    width: calc(100% - 20px);
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #bcd3e6;
+    margin-bottom: 15px;
+    font-size: 15px;
+    background: #f5faff;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #6db5dd;
+}
+
+.btn {
+    width: calc(100% - 20px);
+    background: #6db5dd;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.2s;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.btn:hover {
+    background: #5aa2c7;
+}
+
+.reminder-title {
+    margin-top: 40px;
+    color: #236298;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    width: 360px;
+}
+
+li {
+    background: white;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+    color: #236298;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
